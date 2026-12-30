@@ -9,7 +9,7 @@
 ![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge&labelColor=090a0e)
 ![Brokers Mapped](https://img.shields.io/badge/Brokers%20Mapped-35%2B-f97316?style=for-the-badge&labelColor=090a0e)
 ![No Dependencies](https://img.shields.io/badge/Dependencies-None-06b6d4?style=for-the-badge&labelColor=090a0e)
-![SDVOSB](https://img.shields.io/badge/SDVOSB-Security%20360%2C%20LLC-a855f7?style=for-the-badge&labelColor=090a0e)
+![VOSB](https://img.shields.io/badge/VOSB-Security%20360%2C%20LLC-a855f7?style=for-the-badge&labelColor=090a0e)
 
 ---
 
