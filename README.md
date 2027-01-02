@@ -125,7 +125,7 @@ The wholesale suppliers feeding hundreds of smaller sites. Opt-outs here have th
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/neatlabs-databroker-atlas.git
+git clone https://github.com/neatlabs-ai/databroker-atalas.git
 
 # Open the tool
 open neatlabs-databroker-atlas/neatlabs-databroker-atlas.html
